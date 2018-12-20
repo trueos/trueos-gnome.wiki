@@ -1,1 +1,2 @@
 Documentation
+Installing TrueOS Gnome
