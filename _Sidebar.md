@@ -1,6 +1,6 @@
 Documentation
 
-Installing TrueOS Gnome
+Install TrueOS Gnome
 
 Configure Network
 
